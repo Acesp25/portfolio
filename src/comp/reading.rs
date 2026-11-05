@@ -49,7 +49,7 @@ static REVEREND_INSANITY: LazyLock<Book> = LazyLock::new(|| Book {
     cover: Photo::book("reverendinsanity", "Cover of Reverend Insanity"),
     thoughts: Some(html! {
         p {
-            "Currently on the Three Kings Inheritance arc."
+            "Currently on Volume #3"
         }
     }),
 });

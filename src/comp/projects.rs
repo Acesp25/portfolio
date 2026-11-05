@@ -21,14 +21,14 @@ pub fn projects() -> Markup {
 
 
 static VEB: LazyLock<Project> = LazyLock::new(|| Project {
-    name: "veb(4) Network Driver (WIP)",
+    name: "veb(4) Network Driver",
     brief: "Virtual Ethernet Bridge pseudo-device for FreeBSD",
     img: Photo::project("veb", "veb(4) project banner"),
     tools: vec![C, DTrace, Bhyve, Jails, FreeBSD],
     desc: html! {
         p {
             "A Layer 2 bridge for connecting jails and bhyve VMs, inspired by OpenBSD's veb(4). "
-            "It is structurally close to FreeBSD's own if_bridge(4), but stripped down: "
+            "Derived from FreeBSD's own if_bridge(4), "
             "it does no protocol processing and never attaches itself to the host network stack."
         }
         ul {
@@ -45,7 +45,7 @@ static VEB: LazyLock<Project> = LazyLock::new(|| Project {
     },
     links: vec![Link {
         label: "Code: Acesp/freebsd-veb",
-        href: "https://github.com/Acesp25/freebsd-veb"
+        href: "https://github.com/Acesp25/freebsd-src/tree/veb_driver",
     }],
 });
 
