@@ -44,12 +44,12 @@ static FREEBSD_OSS: LazyLock<Experience> = LazyLock::new(|| Experience {
     },
     links: vec![
         Link {
-            label: "Fall 2026 FreeBSD Vendor Summit Presentation",
-            href: "https://youtu.be/6LU0CgHkFao?si=3WcACWDKd8xOd9je",
-        },
-        Link {
             label: "My commits in freebsd-src",
             href: "https://github.com/freebsd/freebsd-src/commits/main/?author=Acesp25",
+        },
+        Link {
+            label: "Fall 2026 FreeBSD Vendor Summit Presentation",
+            href: "https://youtu.be/6LU0CgHkFao?si=3WcACWDKd8xOd9je",
         },
     ],
 });
@@ -57,7 +57,7 @@ static FREEBSD_OSS: LazyLock<Experience> = LazyLock::new(|| Experience {
 static TXST: LazyLock<Experience> = LazyLock::new(|| Experience {
     name: "Texas State University",
     title: "Deep Learning Researcher",
-    date: "Aug 2024 - Present",
+    date: "Aug 2024 - Dec 2026",
     logo: Photo::experience("txst", "Texas State University"),
     tools: vec![Python, PyTorch, Linux, Bash],
     desc: html! {

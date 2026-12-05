@@ -16,27 +16,6 @@ pub fn about() -> Markup {
                     "Applied Math, and Chinese. I'm currently a deep learning researcher "
                     "for my university while making FreeBSD-based projects on the side."
                 }
-                h3 { "Resumes" }
-                ul .resume-list {
-                    li {
-                        a href="/public/docs/resumes/ace-main.pdf"
-                          download="aaron-espinoza-resume.pdf" {
-                            "Download General Resume"
-                        }
-                    }
-                    li {
-                        a href="/public/docs/resumes/ace-sys.pdf"
-                          download="aaron-espinoza-resume-systems.pdf" {
-                            "Download Systems Engineering Resume"
-                        }
-                    }
-                    li {
-                        a href="/public/docs/resumes/ace-ai.pdf"
-                          download="aaron-espinoza-resume-ai.pdf" {
-                            "Download AI Research Resume"
-                        }
-                    }
-                }
             }))
 
             (stuff(html! {

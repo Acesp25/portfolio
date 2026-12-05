@@ -36,7 +36,7 @@ static VEB: LazyLock<Project> = LazyLock::new(|| Project {
                 "Shorter packet path compared to if_bridge(4) for latency-sensitive workloads."
             }
             li { 
-                "Incorperates extrinsic L2 Host communication via a vport interface, "
+                "Incorporates extrinsic L2 Host communication via a vport interface, "
                 "allowing a more efficient bridging technique for members interfaces." 
             }
             li { "Completly isolated from the host network stack." }
