@@ -26,7 +26,8 @@ static FREEBSD_OSS: LazyLock<Experience> = LazyLock::new(|| Experience {
     desc: html! {
         p {
             "My main focus is mostly on network drivers/the network stack altogether. With "
-            "additional interests on GPIO and character devices/device drivers in general."
+            "additional interests on GPIO and character devices/device drivers in general. "
+            "Currently learning wireless :)"
         }
         ul {
             li {
@@ -41,10 +42,16 @@ static FREEBSD_OSS: LazyLock<Experience> = LazyLock::new(|| Experience {
             li { "Changes go through the project's own review process before they land." }
         }
     },
-    links: vec![Link {
-        label: "My commits in freebsd-src",
-        href: "https://github.com/freebsd/freebsd-src/commits/main/?author=Acesp25",
-    }],
+    links: vec![
+        Link {
+            label: "Fall 2026 FreeBSD Vendor Summit Presentation",
+            href: "https://youtu.be/6LU0CgHkFao?si=3WcACWDKd8xOd9je",
+        },
+        Link {
+            label: "My commits in freebsd-src",
+            href: "https://github.com/freebsd/freebsd-src/commits/main/?author=Acesp25",
+        },
+    ],
 });
 
 static TXST: LazyLock<Experience> = LazyLock::new(|| Experience {
