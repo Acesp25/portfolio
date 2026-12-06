@@ -32,7 +32,7 @@
    the font-size of the element that *uses* it, so 0.35em produced three
    different border widths depending on where it landed. */
 :root {
-    --background-color: #ccbfae;
+    --background-color: #e4d4c8;
     --font-color: #302c2a;
     --accent-color: #4a4a4a;      /* was #5f5f5f -- 3.5:1, failed WCAG AA */
     --highlight-color: #ab9696;
