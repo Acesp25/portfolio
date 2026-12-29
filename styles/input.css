@@ -1,0 +1,102 @@
+@import "tailwindcss" source(none);
+@source "../src";
+
+@font-face {
+    font-family: "IBM Plex Mono";
+    font-weight: 400;
+    font-display: swap;
+    src: url(/public/fonts/IBMPlexMono-Regular.woff2) format("woff2");
+}
+
+@font-face {
+    font-family: "IBM Plex Mono";
+    font-weight: 500;
+    font-display: swap;
+    src: url(/public/fonts/IBMPlexMono-Medium.woff2) format("woff2");
+}
+
+@theme {
+    --color-*: initial; /* only the design system colors exist */
+    --color-whole-milk: #f5efe6;
+    --color-oat: #e4d3c0;
+    --color-choc-milk: #b99a80;
+    --color-cocoa: #795744;
+    --color-dark-choc: #35251f;
+    --color-cream: #fffcf7;
+
+    --font-mono: "IBM Plex Mono", "Noto Sans CJK SC", "PingFang SC",
+                 "Microsoft YaHei", ui-monospace, monospace;
+
+    --shadow-card: 0 2px 4px rgb(53 37 31 / 0.25);
+
+    --text-caption: 0.75rem;
+    --text-caption--line-height: 1.125rem;
+    --text-nav: 0.875rem;
+    --text-nav--line-height: 1.375rem;
+    --text-body: 1rem;
+    --text-body--line-height: 1.625rem;
+    --text-h3: 1.25rem;
+    --text-h3--line-height: 1.75rem;
+    --text-h2: 1.75rem;
+    --text-h2--line-height: 2.25rem;
+    --text-h2--letter-spacing: -0.02em;
+    --text-h1: 2.5rem;
+    --text-h1--line-height: 3rem;
+    --text-h1--letter-spacing: -0.02em;
+    --text-display: 4rem;
+    --text-display--line-height: 4.5rem;
+    --text-display--letter-spacing: -0.03em;
+}
+
+@layer base {
+    html {
+        font-size: clamp(100%, 0.95vw, 175%);
+    }
+
+    body {
+        @apply bg-whole-milk font-mono text-body text-dark-choc;
+    }
+}
+
+/* Tabs: the section named in the URL (#projects) is shown, else home. */
+@layer components {
+    .tab {
+        display: none;
+        scroll-margin-top: 100vh; /* switching tabs stays at the top */
+        animation: tab-in 250ms ease-out;
+    }
+
+    .tab:target,
+    main:not(:has(.tab:target)) > #home {
+        display: block;
+    }
+
+    /* Cards: grid rows can animate from 0fr to 1fr, height: auto can't. */
+    .card::details-content {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition:
+            grid-template-rows 300ms ease,
+            content-visibility 300ms allow-discrete;
+    }
+
+    .card[open]::details-content {
+        grid-template-rows: 1fr;
+    }
+}
+
+@keyframes tab-in {
+    from {
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after,
+    ::details-content {
+        animation: none !important;
+        transition: none !important;
+    }
+}
